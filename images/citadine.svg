@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Citadine moderne">
+  <defs>
+    <linearGradient id="bgCit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1220"/>
+      <stop offset="55%" stop-color="#162033"/>
+      <stop offset="100%" stop-color="#2b1d12"/>
+    </linearGradient>
+    <radialGradient id="glowCit" cx="72%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#d97706" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0c1220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyCit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="45%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="glassCit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="floorCit" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgCit)"/>
+  <rect width="1200" height="675" fill="url(#glowCit)"/>
+  <rect y="470" width="1200" height="205" fill="url(#floorCit)"/>
+  <line x1="0" y1="470" x2="1200" y2="470" stroke="#f59e0b" stroke-opacity="0.28" stroke-width="2"/>
+  <ellipse cx="600" cy="495" rx="390" ry="34" fill="#05080f" opacity="0.82"/>
+  <!-- Hatchback Body -->
+  <path d="M235 425 L252 340 Q268 292 332 272 L458 212 Q510 192 595 192 L748 192 Q808 192 845 235 L905 305 L965 322 Q996 332 1002 368 L1006 425 Q1006 446 982 448 L255 448 Q232 448 235 425 Z" fill="url(#bodyCit)"/>
+  <!-- Accent shoulder line -->
+  <path d="M268 355 Q560 335 955 348" fill="none" stroke="#f59e0b" stroke-width="4" stroke-opacity="0.75"/>
+  <!-- Windows -->
+  <path d="M360 278 L468 220 Q512 204 585 204 L735 204 Q786 204 818 242 L866 300 L340 302 Z" fill="url(#glassCit)"/>
+  <line x1="595" y1="204" x2="585" y2="301" stroke="#475569" stroke-width="6"/>
+  <line x1="728" y1="204" x2="740" y2="301" stroke="#475569" stroke-width="5"/>
+  <!-- Headlight & Taillight -->
+  <path d="M936 334 L992 344 Q996 364 975 372 L928 362 Z" fill="#fef3c7"/>
+  <path d="M938 340 L988 348" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M244 338 L286 334 L276 364 L240 364 Z" fill="#ef4444"/>
+  <!-- Front & Rear Wheels -->
+  <g transform="translate(382, 446)">
+    <circle r="68" fill="#0f172a"/>
+    <circle r="48" fill="#1e293b" stroke="#94a3b8" stroke-width="4"/>
+    <circle r="18" fill="#f59e0b"/>
+    <g stroke="#cbd5e1" stroke-width="5" stroke-linecap="round">
+      <line x1="0" y1="-42" x2="0" y2="-18"/><line x1="0" y1="18" x2="0" y2="42"/>
+      <line x1="-42" y1="0" x2="-18" y2="0"/><line x1="18" y1="0" x2="42" y2="0"/>
+      <line x1="-30" y1="-30" x2="-13" y2="-13"/><line x1="13" y1="13" x2="30" y2="30"/>
+      <line x1="30" y1="-30" x2="13" y2="-13"/><line x1="-13" y1="13" x2="-30" y2="30"/>
+    </g>
+  </g>
+  <g transform="translate(832, 446)">
+    <circle r="68" fill="#0f172a"/>
+    <circle r="48" fill="#1e293b" stroke="#94a3b8" stroke-width="4"/>
+    <circle r="18" fill="#f59e0b"/>
+    <g stroke="#cbd5e1" stroke-width="5" stroke-linecap="round">
+      <line x1="0" y1="-42" x2="0" y2="-18"/><line x1="0" y1="18" x2="0" y2="42"/>
+      <line x1="-42" y1="0" x2="-18" y2="0"/><line x1="18" y1="0" x2="42" y2="0"/>
+      <line x1="-30" y1="-30" x2="-13" y2="-13"/><line x1="13" y1="13" x2="30" y2="30"/>
+      <line x1="30" y1="-30" x2="13" y2="-13"/><line x1="-13" y1="13" x2="-30" y2="30"/>
+    </g>
+  </g>
+</svg>

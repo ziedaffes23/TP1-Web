@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Véhicule commercial">
+  <defs>
+    <linearGradient id="bgCom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1220"/>
+      <stop offset="55%" stop-color="#1b263b"/>
+      <stop offset="100%" stop-color="#3a2310"/>
+    </linearGradient>
+    <radialGradient id="glowCom" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0c1220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyCom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgCom)"/>
+  <rect width="1200" height="675" fill="url(#glowCom)"/>
+  <rect y="475" width="1200" height="200" fill="#090e18"/>
+  <line x1="0" y1="475" x2="1200" y2="475" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="2"/>
+  <ellipse cx="600" cy="502" rx="430" ry="34" fill="#04070d" opacity="0.85"/>
+  <!-- Commercial Van Body -->
+  <path d="M195 435 L195 215 Q195 178 238 178 L720 178 Q765 178 795 212 L880 296 L975 316 Q1010 326 1015 365 L1018 435 Q1018 450 994 450 L218 450 Q195 450 195 435 Z" fill="url(#bodyCom)"/>
+  <!-- Side Panel Line & Amber Stripe -->
+  <line x1="220" y1="352" x2="985" y2="352" stroke="#d97706" stroke-width="5"/>
+  <line x1="655" y1="195" x2="655" y2="442" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Cab Windshield & Side Window -->
+  <path d="M680 205 L758 205 Q784 205 806 230 L862 292 L680 292 Z" fill="#0f172a"/>
+  <!-- Cargo Side Accent -->
+  <rect x="245" y="215" width="380" height="105" rx="14" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <!-- Headlight & Taillight -->
+  <path d="M950 336 L1004 345 Q1008 368 988 375 L944 366 Z" fill="#fef3c7"/>
+  <rect x="195" y="325" width="22" height="58" rx="4" fill="#ef4444"/>
+  <!-- Wheels -->
+  <g transform="translate(345, 448)">
+    <circle r="68" fill="#0f172a"/>
+    <circle r="46" fill="#1e293b" stroke="#94a3b8" stroke-width="4"/>
+    <circle r="16" fill="#f59e0b"/>
+  </g>
+  <g transform="translate(865, 448)">
+    <circle r="68" fill="#0f172a"/>
+    <circle r="46" fill="#1e293b" stroke="#94a3b8" stroke-width="4"/>
+    <circle r="16" fill="#f59e0b"/>
+  </g>
+</svg>

@@ -1,0 +1,172 @@
+:root {
+    color-scheme: light;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.catalogue-hero {
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    background:
+        radial-gradient(ellipse at 88% 12%, rgb(245 158 11 / 26%), transparent 40%),
+        linear-gradient(120deg, #0c1220 0%, #162033 70%, #2b1d12 140%);
+    border-bottom: 1px solid rgb(255 255 255 / 8%);
+}
+
+.catalogue-hero .text-body-secondary {
+    color: #cbd5e1 !important;
+}
+
+.catalogue-hero .container {
+    max-width: 1140px;
+}
+
+.stat-card {
+    position: relative;
+    border-left: 4px solid var(--ar-accent, #d97706);
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.75rem 1.75rem rgb(12 18 32 / 8%);
+}
+
+.stat-icon {
+    width: 3.1rem;
+    height: 3.1rem;
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.9rem;
+    font-size: 1.35rem;
+}
+
+.stat-icon.bg-primary-subtle {
+    color: #b45309 !important;
+    background-color: #fef3c7 !important;
+}
+
+.stat-value {
+    font-size: 1.45rem;
+    font-weight: 800;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+
+.catalogue-card {
+    border-color: var(--bs-border-color);
+    box-shadow: 0 0.75rem 2rem rgb(12 18 32 / 6%);
+}
+
+.filter-toolbar {
+    padding: 1.15rem;
+    border-radius: 1rem;
+    background: var(--bs-tertiary-bg);
+    border: 1px solid var(--bs-border-color);
+}
+
+#filtres .filter-btn {
+    border-radius: 999px;
+    padding: 0.45rem 1rem;
+    font-size: 0.9rem;
+}
+
+#tableCatalogue th {
+    white-space: nowrap;
+}
+
+#tableCatalogue td {
+    vertical-align: middle;
+}
+
+.vehicle-thumbnail {
+    width: 6.25rem;
+    height: 3.5rem;
+    object-fit: cover;
+    border: 1px solid var(--bs-border-color);
+}
+
+.dt-container .dt-search input,
+.dt-container .dt-length select {
+    min-height: 2.45rem;
+    border: 1px solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    padding: 0.35rem 0.7rem;
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+.dt-container .dt-search input:focus,
+.dt-container .dt-length select:focus {
+    border-color: #d97706;
+    outline: 0;
+    box-shadow: 0 0 0 0.22rem rgb(217 119 6 / 18%);
+}
+
+.dt-container .dt-search input:focus-visible,
+.dt-container .dt-length select:focus-visible,
+#filtres .btn:focus-visible,
+#effacerFiltres:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+#filtreMarque,
+#filtrePrixMax,
+#filtreDisponibilite,
+#triPrix {
+    min-height: 2.85rem;
+}
+
+html[data-bs-theme="dark"] .catalogue-card {
+    box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 28%);
+}
+
+html[data-bs-theme="dark"] .stat-icon.bg-primary-subtle {
+    color: #fbbf24 !important;
+    background-color: rgb(245 158 11 / 16%) !important;
+}
+
+@media (max-width: 575.98px) {
+    .catalogue-hero {
+        padding-top: 2.5rem !important;
+        padding-bottom: 2.5rem !important;
+    }
+
+    .catalogue-hero .display-5 {
+        font-size: 2rem;
+    }
+
+    #filtres .btn {
+        flex: 1 1 auto;
+    }
+
+    .dt-container .dt-layout-row {
+        align-items: stretch;
+    }
+
+    .dt-container .dt-search,
+    .dt-container .dt-length {
+        text-align: left;
+    }
+
+    .dt-container .dt-search input {
+        width: min(100%, 16rem);
+        margin-left: 0;
+    }
+
+    #tableCatalogue {
+        min-width: 760px;
+    }
+}

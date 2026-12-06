@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Berline executive">
+  <defs>
+    <linearGradient id="bgBer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e1a"/>
+      <stop offset="60%" stop-color="#131c2e"/>
+      <stop offset="100%" stop-color="#291a0e"/>
+    </linearGradient>
+    <radialGradient id="glowBer" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090e1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyBer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="glassBer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="45%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgBer)"/>
+  <rect width="1200" height="675" fill="url(#glowBer)"/>
+  <!-- Architectural grid lines -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="475"/><line x1="400" y1="0" x2="400" y2="475"/>
+    <line x1="600" y1="0" x2="600" y2="475"/><line x1="800" y1="0" x2="800" y2="475"/>
+    <line x1="1000" y1="0" x2="1000" y2="475"/>
+  </g>
+  <rect y="475" width="1200" height="200" fill="#070a12"/>
+  <line x1="0" y1="475" x2="1200" y2="475" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="2"/>
+  <ellipse cx="600" cy="500" rx="450" ry="34" fill="#020408" opacity="0.9"/>
+  <!-- Executive Sedan Body -->
+  <path d="M165 422 L176 355 Q186 322 232 315 L330 296 L455 215 Q515 186 635 186 L748 188 Q815 192 872 248 L935 302 L1015 322 Q1052 332 1055 372 L1052 426 Q1048 448 1020 448 L195 448 Q165 448 165 422 Z" fill="url(#bodyBer)" stroke="#475569" stroke-width="2"/>
+  <!-- Chrome & Amber Trim -->
+  <path d="M210 348 Q580 326 1015 344" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-opacity="0.85"/>
+  <!-- Sedan Windows -->
+  <path d="M352 294 L468 224 Q520 198 630 198 L738 200 Q795 204 845 250 L895 296 Z" fill="url(#glassBer)"/>
+  <line x1="615" y1="198" x2="608" y2="296" stroke="#94a3b8" stroke-width="5"/>
+  <line x1="762" y1="202" x2="778" y2="296" stroke="#94a3b8" stroke-width="4"/>
+  <!-- LED Headlight & Taillight -->
+  <path d="M975 335 L1042 346 Q1046 364 1020 370 L965 360 Z" fill="#fef3c7"/>
+  <path d="M978 342 L1035 352" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M174 336 L228 332 L218 358 L170 358 Z" fill="#ef4444"/>
+  <!-- Wheels -->
+  <g transform="translate(340, 448)">
+    <circle r="70" fill="#05080f"/>
+    <circle r="50" fill="#162033" stroke="#cbd5e1" stroke-width="4"/>
+    <circle r="17" fill="#f59e0b"/>
+    <g stroke="#e2e8f0" stroke-width="4.5" stroke-linecap="round">
+      <line x1="0" y1="-44" x2="0" y2="-17"/><line x1="0" y1="17" x2="0" y2="44"/>
+      <line x1="-44" y1="0" x2="-17" y2="0"/><line x1="17" y1="0" x2="44" y2="0"/>
+      <line x1="-31" y1="-31" x2="-12" y2="-12"/><line x1="12" y1="12" x2="31" y2="31"/>
+      <line x1="31" y1="-31" x2="12" y2="-12"/><line x1="-12" y1="12" x2="-31" y2="31"/>
+    </g>
+  </g>
+  <g transform="translate(880, 448)">
+    <circle r="70" fill="#05080f"/>
+    <circle r="50" fill="#162033" stroke="#cbd5e1" stroke-width="4"/>
+    <circle r="17" fill="#f59e0b"/>
+    <g stroke="#e2e8f0" stroke-width="4.5" stroke-linecap="round">
+      <line x1="0" y1="-44" x2="0" y2="-17"/><line x1="0" y1="17" x2="0" y2="44"/>
+      <line x1="-44" y1="0" x2="-17" y2="0"/><line x1="17" y1="0" x2="44" y2="0"/>
+      <line x1="-31" y1="-31" x2="-12" y2="-12"/><line x1="12" y1="12" x2="31" y2="31"/>
+      <line x1="31" y1="-31" x2="12" y2="-12"/><line x1="-12" y1="12" x2="-31" y2="31"/>
+    </g>
+  </g>
+</svg>
